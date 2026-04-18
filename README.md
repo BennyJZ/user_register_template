@@ -1,2 +1,4 @@
 - [ ] combine Active Indicator & logOut button //for simpler auth testing
 - [ ] indicate role of Active user
+- [ ] AuthCheck when assigning username, needs to assign another value when false
+- [ ] Add table for each profile for personal information
