@@ -1,0 +1,2 @@
+- [ ] combine Active Indicator & logOut button //for simpler auth testing
+- [ ] indicate role of Active user
